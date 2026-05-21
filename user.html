@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhutan Dashboard</title>
+<link rel="stylesheet" href="user.css">
+</head>
+
+<body>
+
+<!-- BACK BUTTON -->
+<a href="index.html" class="back-btn">← Back</a>
+
+<div class="container">
+
+  <!-- PROFILE -->
+  <section class="card profile">
+
+    <input type="file" id="pfpInput" hidden>
+
+    <img id="pfp" src="https://i.imgur.com/6VBx3io.png"
+    onclick="document.getElementById('pfpInput').click()">
+
+    <div class="profile-info">
+      <h3 id="displayName">Traveler</h3>
+
+      <div class="row">
+        <input id="nameInput" placeholder="Enter name">
+        <button onclick="updateName()">Save</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- XP -->
+  <section class="card">
+
+    <h2>🔥 XP System</h2>
+
+    <div class="bar"><div id="xpBar"></div></div>
+    <p id="xpText">0 / 100 XP</p>
+
+    <button onclick="earnXP()">Earn XP</button>
+
+    <h3>🏅 Badges</h3>
+
+    <div class="badges">
+      <div class="badge" id="b1">🥾 Explorer</div>
+      <div class="badge" id="b2">📸 Photographer</div>
+      <div class="badge" id="b3">🏔 Trekker</div>
+      <div class="badge" id="b4">👑 Master</div>
+    </div>
+
+  </section>
+
+  <!-- CHECKLIST -->
+  <section class="card">
+
+    <h2>🧳 Checklist</h2>
+
+    <div class="row">
+      <input id="taskInput" placeholder="Add task">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+  </section>
+
+  <!-- FEED -->
+  <section class="card">
+
+    <h2>📸 Travel Feed</h2>
+
+    <textarea id="postText" placeholder="Write description..."></textarea>
+    <input type="file" id="postImg">
+    <button onclick="addPost()">Post</button>
+
+    <div id="feed"></div>
+
+  </section>
+
+</div>
+
+<!-- POPUP -->
+<div id="popup"></div>
+
+<script src="usser.js"></script>
+</body>
+</html>
